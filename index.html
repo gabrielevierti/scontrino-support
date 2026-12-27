@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scontrino, assistenza</title>
+<meta name="description" content="Domande frequenti e contatti per Scontrino, l'app per iPhone che dice quanto puoi spendere oggi.">
+<link rel="icon" href="icona.png">
+<style>
+:root { --blu: #2431a6; --inchiostro: #151938; --tenue: #585d86; --filo: #b9bee6; --rosso: #c22b52; }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--blu); color: var(--inchiostro); font: 17px/1.55 -apple-system, "SF Pro Text", system-ui, sans-serif; padding: 28px 16px 64px; }
+a { color: var(--blu); }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--rosso); outline-offset: 3px; border-radius: 4px; }
+.fessura { max-width: 716px; height: 18px; margin: 0 auto; border-radius: 9px; background: #121a63; box-shadow: inset 0 3px 4px #0008, 0 1px 0 #ffffff30; }
+.carta { max-width: 660px; margin: -9px auto 0; background: linear-gradient(#2431a640, #2431a600 34px), #fff; padding: 52px clamp(20px, 6vw, 56px) 64px;
+  --d: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 20px 100%; -webkit-mask: var(--d); mask: var(--d); }
+.testa { text-align: center; }
+.testa img { width: 92px; height: 92px; border-radius: 22px; }
+h1, h2, .grande { font-family: -apple-system, "SF Pro Display", system-ui, sans-serif; font-stretch: condensed; font-weight: 800; line-height: 1.08; }
+h1 { font-size: clamp(38px, 9vw, 56px); margin-top: 16px; text-wrap: balance; }
+h2 { font-size: 25px; margin: 0 0 10px; }
+.sotto { color: var(--tenue); font-size: 19px; margin-top: 8px; text-wrap: balance; }
+section { border-top: 2px dashed var(--filo); margin-top: 30px; padding-top: 28px; }
+p + p, ul { margin-top: 10px; }
+ul { padding-left: 20px; }
+.schermo { display: block; width: min(280px, 74%); height: auto; margin: 32px auto 0; border-radius: 40px; border: 7px solid #0b0d1e; }
+details { border-bottom: 1px solid #dcdff2; padding: 12px 0; }
+summary { font-weight: 650; cursor: pointer; }
+details p { margin-top: 8px; color: var(--tenue); }
+.piede { color: var(--tenue); font-size: 15px; text-align: center; }
+</style>
+</head>
+<body>
+<div class="fessura"></div>
+<main class="carta">
+  <header class="testa">
+    <img src="icona.png" alt="">
+    <h1>Scontrino</h1>
+    <p class="sotto">Quanto puoi spendere oggi, come su uno scontrino. Per iPhone.</p>
+  </header>
+  <img class="schermo" src="oggi.png" width="603" height="1311" alt="La schermata Oggi di Scontrino, con quanto resta da spendere e le spese della giornata.">
+  <section>
+    <h2>Domande frequenti</h2>
+    <details><summary>Dove finiscono i miei dati?</summary><p>Restano sul tuo iPhone, con una copia nel tuo iCloud se è attivo. Non c'è nessun server: non li vedo nemmeno io.</p></details>
+    <details><summary>Come faccio a cambiare telefono?</summary><p>Accedi sul nuovo iPhone con lo stesso account Apple e apri Scontrino: al primo avvio propone la copia trovata su iCloud. In alternativa, da Impostazioni › Copie, salva un file sul vecchio e ripristinalo sul nuovo.</p></details>
+    <details><summary>Si collega alla mia banca?</summary><p>No. Le spese le segni tu, oppure si segnano da sole quando paghi con Apple Pay, creando l'automazione spiegata in Impostazioni › Apple Pay automatico.</p></details>
+    <details><summary>Come viene calcolato quanto posso spendere oggi?</summary><p>Dalle entrate del mese si tolgono le spese fisse e quello che metti da parte. Il resto si divide per i giorni che mancano, meno quello che hai già speso oggi. Nell'app, sotto il numero, c'è Come si calcola.</p></details>
+    <details><summary>Lo scontrino all'apertura mi dà fastidio, posso toglierlo?</summary><p>Sì: Impostazioni › Stampante. Puoi farlo uscire una volta al giorno, sempre o mai, e spegnere i suoni.</p></details>
+    <details><summary>Posso provarla senza inserire i miei numeri?</summary><p>Sì: Impostazioni › Aiuto › Prova con numeri di esempio, o il pulsante in fondo al primo passaggio iniziale. I tuoi dati non vengono toccati.</p></details>
+    <details><summary>Come cancello tutto?</summary><p>Impostazioni › Cancellare › Ricomincia da zero svuota l'app. La copia in iCloud si elimina da Impostazioni di iPhone, toccando il tuo nome e poi iCloud.</p></details>
+    <details><summary>Le previsioni e gli investimenti sono consigli?</summary><p>No. Sono calcoli sui numeri che inserisci tu e sul rendimento che ipotizzi tu. Non tengono conto di tasse, costi e inflazione, e non sono una consulenza finanziaria.</p></details>
+  </section>
+  <section>
+    <h2>Serve una mano?</h2>
+    <p>Scrivi a <a href="mailto:gabriele.vierti@gmail.com?subject=Scontrino">gabriele.vierti@gmail.com</a>. Se qualcosa non va, aggiungi il modello di iPhone, la versione di iOS e uno screenshot senza le tue cifre.</p>
+  </section>
+  <section class="piede">
+    <p><a href="privacy.html">Informativa sulla privacy</a></p>
+    <p>© 2026 Gabriele Vierti</p>
+  </section>
+</main>
+</body>
+</html>

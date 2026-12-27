@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scontrino, privacy</title>
+<meta name="description" content="Informativa sulla privacy di Scontrino: nessun dato raccolto.">
+<link rel="icon" href="icona.png">
+<style>
+:root { --blu: #2431a6; --inchiostro: #151938; --tenue: #585d86; --filo: #b9bee6; --rosso: #c22b52; }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--blu); color: var(--inchiostro); font: 17px/1.55 -apple-system, "SF Pro Text", system-ui, sans-serif; padding: 28px 16px 64px; }
+a { color: var(--blu); }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--rosso); outline-offset: 3px; border-radius: 4px; }
+.fessura { max-width: 716px; height: 18px; margin: 0 auto; border-radius: 9px; background: #121a63; box-shadow: inset 0 3px 4px #0008, 0 1px 0 #ffffff30; }
+.carta { max-width: 660px; margin: -9px auto 0; background: linear-gradient(#2431a640, #2431a600 34px), #fff; padding: 52px clamp(20px, 6vw, 56px) 64px;
+  --d: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 20px 100%; -webkit-mask: var(--d); mask: var(--d); }
+.testa { text-align: center; }
+.testa img { width: 92px; height: 92px; border-radius: 22px; }
+h1, h2, .grande { font-family: -apple-system, "SF Pro Display", system-ui, sans-serif; font-stretch: condensed; font-weight: 800; line-height: 1.08; }
+h1 { font-size: clamp(38px, 9vw, 56px); margin-top: 16px; text-wrap: balance; }
+h2 { font-size: 25px; margin: 0 0 10px; }
+.sotto { color: var(--tenue); font-size: 19px; margin-top: 8px; text-wrap: balance; }
+section { border-top: 2px dashed var(--filo); margin-top: 30px; padding-top: 28px; }
+p + p, ul { margin-top: 10px; }
+ul { padding-left: 20px; }
+.schermo { display: block; width: min(280px, 74%); height: auto; margin: 32px auto 0; border-radius: 40px; border: 7px solid #0b0d1e; }
+details { border-bottom: 1px solid #dcdff2; padding: 12px 0; }
+summary { font-weight: 650; cursor: pointer; }
+details p { margin-top: 8px; color: var(--tenue); }
+.piede { color: var(--tenue); font-size: 15px; text-align: center; }
+</style>
+</head>
+<body>
+<div class="fessura"></div>
+<main class="carta">
+  <header class="testa">
+    <h1>Privacy</h1>
+    <p class="sotto">Scontrino non raccoglie nessun dato. Aggiornata il 27 dicembre 2026.</p>
+  </header>
+  <section>
+    <h2>Cosa raccogliamo</h2>
+    <p>Niente. Scontrino non ha un server, non chiede di registrarsi, non contiene pubblicità né strumenti di statistica, e non condivide dati con nessuno.</p>
+  </section>
+  <section>
+    <h2>Dove stanno i tuoi dati</h2>
+    <p>Conti, spese e impostazioni restano sul tuo iPhone. Se iCloud è attivo, una copia compressa viene salvata nel tuo spazio personale di iCloud e serve a ritrovare tutto quando cambi telefono. Lo sviluppatore non può leggerla.</p>
+    <p>I file che esporti (CSV o copia completa) vanno dove scegli tu.</p>
+  </section>
+  <section>
+    <h2>Permessi</h2>
+    <ul>
+      <li><strong>Fotocamera e foto</strong>: per leggere l'importo da uno scontrino o da uno screenshot. La lettura avviene sull'iPhone; l'immagine non viene conservata né inviata.</li>
+      <li><strong>Face ID</strong>: per aprire l'app col tuo volto, se lo attivi. Scontrino riceve da iOS solo l'esito.</li>
+      <li><strong>Notifiche</strong>: promemoria creati sull'iPhone, se li attivi.</li>
+      <li><strong>Apple Pay</strong>: se crei l'automazione nell'app Comandi, iOS passa a Scontrino importo, negozio e carta del pagamento. Restano sull'iPhone. Scontrino non può pagare né vedere i dati della carta.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Per quanto tempo, e come cancellarli</h2>
+    <p>Restano finché li tieni tu. In Impostazioni › Cancellare puoi togliere i movimenti o ricominciare da zero; disinstallando l'app spariscono dal telefono. La copia in iCloud si elimina da Impostazioni di iPhone, toccando il tuo nome e poi iCloud.</p>
+  </section>
+  <section>
+    <h2>Contatti</h2>
+    <p>Per qualsiasi domanda: <a href="mailto:gabriele.vierti@gmail.com?subject=Privacy%20di%20Scontrino">gabriele.vierti@gmail.com</a>. Se questa informativa cambia, la nuova versione compare su questa pagina con la data.</p>
+  </section>
+  <section class="piede">
+    <p><a href="index.html">Torna a Scontrino</a></p>
+    <p>© 2026 Gabriele Vierti</p>
+  </section>
+</main>
+</body>
+</html>
